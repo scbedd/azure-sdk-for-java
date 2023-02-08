@@ -26,7 +26,7 @@ public class TestProxyTestBase extends TestBase {
         testMode = initializeTestMode();
         if (useTestProxy() && (testMode == TestMode.PLAYBACK || testMode == TestMode.RECORD)) {
             testProxyManager = new TestProxyManager(InterceptorManager.getRecordFolder());
-            testProxyManager.startProxy();
+            // testProxyManager.startProxy();
         }
     }
 
