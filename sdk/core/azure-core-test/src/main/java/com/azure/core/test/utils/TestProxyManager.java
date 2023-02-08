@@ -33,7 +33,7 @@ public class TestProxyManager {
 
         // This is necessary to stop the proxy when the debugger is stopped.
         Runtime.getRuntime().addShutdownHook(new Thread(this::stopProxy));
-        TestProxyDownloader.installTestProxy();
+        // TestProxyDownloader.installTestProxy();
     }
 
     /**
