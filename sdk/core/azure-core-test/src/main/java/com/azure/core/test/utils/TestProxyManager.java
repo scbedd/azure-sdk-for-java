@@ -75,8 +75,8 @@ public class TestProxyManager {
      * Stop the running instance of the test proxy.
      */
     public void stopProxy() {
-        if (proxy.isAlive()) {
-            proxy.destroy();
-        }
+        // if (proxy.isAlive()) {
+        //     proxy.destroy();
+        // }
     }
 }
